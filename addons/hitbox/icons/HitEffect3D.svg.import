@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4b20wlarftc3"
-path="res://.godot/imported/HitEffect3D.svg-bf929a400e4370cfb58247ff20440e40.ctex"
+path="res://.godot/imported/HitEffect3D.svg-d22e0ac596d8c41ee00aa1183c257bce.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://addons/hitbox/icons/HitEffect3D.svg"
-dest_files=["res://.godot/imported/HitEffect3D.svg-bf929a400e4370cfb58247ff20440e40.ctex"]
+dest_files=["res://.godot/imported/HitEffect3D.svg-d22e0ac596d8c41ee00aa1183c257bce.ctex"]
 
 [params]
 

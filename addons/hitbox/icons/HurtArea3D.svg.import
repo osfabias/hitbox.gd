@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://binpnea3mvgt1"
-path="res://.godot/imported/HurtArea3D.svg-83d5269d1ee4057fe317fbe814c510fc.ctex"
+path="res://.godot/imported/HurtArea3D.svg-951ba61309467f3e5fc47ff1b1774841.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://addons/hitbox/icons/HurtArea3D.svg"
-dest_files=["res://.godot/imported/HurtArea3D.svg-83d5269d1ee4057fe317fbe814c510fc.ctex"]
+dest_files=["res://.godot/imported/HurtArea3D.svg-951ba61309467f3e5fc47ff1b1774841.ctex"]
 
 [params]
 
